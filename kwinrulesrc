@@ -1,0 +1,13 @@
+[General]
+count=1
+rules=cef018d3-c442-45a2-b447-dcab4b180d1c
+
+[cef018d3-c442-45a2-b447-dcab4b180d1c]
+Description=虚拟键盘窗口不捕捉焦点
+above=true
+aboverule=2
+acceptfocusrule=2
+opacityinactive=60
+opacityinactiverule=2
+wmclass=osk.py
+wmclassmatch=2

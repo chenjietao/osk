@@ -1,0 +1,22 @@
+[Desktop Entry]
+Name=虚拟键盘
+Comment=Wayland 屏幕键盘 (uinput)
+Exec=@OSK_BIN@ --theme dark
+Icon=input-keyboard-virtual
+Type=Application
+Categories=Utility;
+Terminal=false
+StartupWMClass=osk.py
+Actions=dark;light;system;
+
+[Desktop Action dark]
+Name=深色主题
+Exec=@OSK_BIN@ --theme dark
+
+[Desktop Action light]
+Name=浅色主题
+Exec=@OSK_BIN@ --theme light
+
+[Desktop Action system]
+Name=系统主题
+Exec=@OSK_BIN@ --theme system
